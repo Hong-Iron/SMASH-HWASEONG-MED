@@ -1,0 +1,34 @@
+{
+ "region": "경기 화성시 남양읍",
+ "nameEn": "Hwaseong Medi-Science University",
+ "added": "2026-12-11",
+ "rank": 343,
+ "total": 354,
+ "nearby": [
+  {
+   "code": "SWCU",
+   "campus": "수원가톨릭대학교",
+   "km": 8.4
+  },
+  {
+   "code": "JANGAN",
+   "campus": "장안대학교",
+   "km": 9.7
+  },
+  {
+   "code": "UHS",
+   "campus": "협성대학교",
+   "km": 10.1
+  },
+  {
+   "code": "HYU-ERICA",
+   "campus": "한양대학교 ERICA캠퍼스",
+   "km": 10.5
+  },
+  {
+   "code": "USW",
+   "campus": "수원대학교",
+   "km": 12.2
+  }
+ ]
+}
